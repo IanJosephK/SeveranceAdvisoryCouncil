@@ -1,0 +1,393 @@
+/* ===== HOME PAGE ===== */
+.home {
+  padding: 80px 48px 60px;
+  text-align: center;
+}
+
+.lumon-header {
+  margin-bottom: 60px;
+}
+
+.lumon-title {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--text);
+  margin-bottom: 16px;
+}
+
+.lumon-subtitle {
+  font-size: 36px;
+  font-weight: 300;
+  letter-spacing: 0.02em;
+  color: var(--text-h);
+  margin-bottom: 12px;
+}
+
+.lumon-tagline {
+  font-size: 14px;
+  font-style: italic;
+  letter-spacing: 0.05em;
+  color: var(--text);
+}
+
+/* --- Dilemma Form --- */
+.dilemma-form {
+  max-width: 600px;
+  margin: 0 auto 60px;
+  text-align: left;
+}
+
+.dilemma-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text);
+  margin-bottom: 12px;
+}
+
+.dilemma-input {
+  width: 100%;
+  padding: 16px;
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-h);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  resize: vertical;
+  margin-bottom: 16px;
+}
+
+.dilemma-input:focus {
+  outline: none;
+  border-color: var(--text-h);
+}
+
+.dilemma-input::placeholder {
+  color: #aaa;
+  font-style: italic;
+}
+
+/* --- Home Leaderboard Preview --- */
+.home-leaderboard {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.section-title {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text);
+  margin-bottom: 20px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.leaderboard-preview {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.leaderboard-preview:hover {
+  background: var(--bg-surface);
+  padding-left: 12px;
+  padding-right: 12px;
+  margin-left: -12px;
+  margin-right: -12px;
+}
+
+.preview-dilemma {
+  font-size: 14px;
+  font-style: italic;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.preview-directive {
+  font-size: 13px;
+  color: var(--text-h);
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
+.preview-votes {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+/* ===== SEVERED FLOOR ===== */
+.severed-floor,
+.session-view {
+  padding: 48px;
+}
+
+.floor-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.floor-title {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--text);
+  margin-bottom: 20px;
+}
+
+.floor-dilemma {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--text-h);
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.dilemma-prefix {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+/* --- Adviser Grid --- */
+.advisers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.adviser-card {
+  border: 1px solid var(--border);
+  padding: 24px;
+  background: var(--bg);
+  min-height: 160px;
+}
+
+.adviser-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.adviser-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 2px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  flex-shrink: 0;
+  background: var(--bg);
+}
+
+.adviser-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-h);
+  letter-spacing: 0.02em;
+}
+
+.adviser-designation {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.adviser-text {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--text-h);
+}
+
+.adviser-waiting {
+  font-style: italic;
+  color: var(--text);
+  font-size: 13px;
+}
+
+/* ===== DIRECTIVE PANEL ===== */
+.directive-panel {
+  border: 3px solid var(--text-h);
+  padding: 32px;
+  margin: 40px 0;
+  text-align: center;
+  background: var(--bg);
+}
+
+.directive-header {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--text);
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.directive-body {
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--text-h);
+  padding: 0 20px;
+  margin-bottom: 24px;
+}
+
+.directive-footer {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text);
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+/* --- Floor Actions --- */
+.floor-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding-top: 24px;
+  flex-wrap: wrap;
+}
+
+/* ===== LEADERBOARD PAGE ===== */
+.leaderboard {
+  padding: 48px;
+}
+
+.leaderboard-title {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--text);
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.leaderboard-subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: var(--text);
+  margin-bottom: 40px;
+  font-style: italic;
+}
+
+.leaderboard-list {
+  max-width: 700px;
+  margin: 0 auto 40px;
+}
+
+.leaderboard-entry {
+  display: flex;
+  gap: 20px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.entry-rank {
+  font-size: 24px;
+  font-weight: 300;
+  color: var(--border);
+  min-width: 40px;
+  text-align: right;
+  padding-top: 2px;
+}
+
+.entry-content {
+  flex: 1;
+}
+
+.entry-dilemma {
+  font-size: 14px;
+  font-style: italic;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.entry-directive {
+  font-family: var(--serif);
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-h);
+  margin-bottom: 10px;
+}
+
+.entry-meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.entry-votes {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .home {
+    padding: 48px 24px 40px;
+  }
+
+  .lumon-subtitle {
+    font-size: 26px;
+  }
+
+  .severed-floor,
+  .session-view,
+  .leaderboard {
+    padding: 32px 20px;
+  }
+
+  .advisers-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .directive-panel {
+    padding: 24px 16px;
+  }
+
+  .directive-body {
+    font-size: 16px;
+    padding: 0;
+  }
+
+  .floor-actions {
+    flex-direction: column;
+  }
+
+  .leaderboard-entry {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .entry-rank {
+    text-align: left;
+  }
+}
